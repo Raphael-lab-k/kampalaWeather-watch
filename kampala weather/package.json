@@ -1,0 +1,26 @@
+{
+  "name": "kampala-flood-watch",
+  "version": "0.1.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "axios": "^1.6.6",
+    "expo": "~49.0.19",
+    "expo-location": "~16.1.0",
+    "react": "18.2.0",
+    "react-native": "0.72.10",
+    "react-native-maps": "1.7.1",
+    "expo-splash-screen": "~0.20.5",
+    "expo-status-bar": "~1.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.22.20",
+    "eas-cli": "^18.11.0"
+  }
+}
